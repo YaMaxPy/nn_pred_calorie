@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data
+data/images/*
+!data/images/.gitkeep
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Logs and outputs
+runs/
+logs/
+outputs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*

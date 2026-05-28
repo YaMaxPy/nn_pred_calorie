@@ -1,0 +1,508 @@
+dish_id,total_calories,total_mass,split,ingredients_list
+dish_1561662216,300.794281,193.0,test,"soy sauce, garlic, white rice, parsley, onions, brown rice, vinegar, apple, mixed greens, sugar, salt, lemon juice, olive oil, pork, bok choy, pepper, millet"
+dish_1562008979,382.936646,290.0,test,"jalapenos, lemon juice, pork, wheat berry, cabbage, pepper, salt, carrot, garlic, caesar salad, olive oil, parsley, mayonnaise"
+dish_1561739238,274.190002,257.0,test,"egg whites, hash browns, berries, sweet potato"
+dish_1562691032,419.681702,415.0,test,"berries, olive oil, pineapple, scrambled eggs, roasted potatoes, broccoli"
+dish_1558549773,2.3,10.0,test,spinach (raw)
+dish_1566920365,490.421692,871.0,test,"salsa, sweet potato, olive oil, egg whites"
+dish_1563984242,402.117035,753.0,test,"sweet potato, egg whites, pineapple, olive oil, cantaloupe"
+dish_1563998323,634.505066,574.0,test,"roasted potatoes, shallots, olive oil, tatsoi, butter, jalapenos, wheat berry, mushroom, steak, oregano, chicken, pepper, salt, garlic, white wine, cilantro, vinegar, thyme, lemon juice, rosemary, arugula, basil, brown rice, cream, parsley, cauliflower"
+dish_1563996485,178.039185,201.0,test,"salt, pepper, blueberries, chard, arugula, vinegar, mustard, olive oil, walnuts, roasted potatoes, cauliflower"
+dish_1559239151,9.2,40.0,test,spinach (raw)
+dish_1563998210,148.089218,91.0,test,"garlic, olive oil, thyme, lemon juice, butter, cream, oregano, chicken, pepper, white wine, shallots, arugula, rosemary, mushroom, basil, wheat berry, salt"
+dish_1558376306,372.167999,108.0,test,sausage
+dish_1558114086,74.360001,143.0,test,deprecated
+dish_1558720236,887.823059,407.0,test,"apple, carrot, cauliflower, almonds"
+dish_1562618000,685.993896,448.0,test,"vinegar, olive oil, garlic, mustard greens, pepper, salt, radishes, lemon juice, thyme, brown rice, parsley, basil, arugula, chicken thighs, chickpeas, broccoli"
+dish_1562617703,179.630005,110.0,test,frozen yogurt
+dish_1566502505,454.517365,275.0,test,"sun dried tomatoes, bok choy, pork, corn on the cob, cucumbers, onions, salt, soy sauce, garlic, sugar, pepper, white rice, vinegar, spinach (raw), mustard, olive oil"
+dish_1566849923,127.970001,240.0,test,"olives, cherry tomatoes, carrot"
+dish_1566502537,517.644226,315.0,test,"corn on the cob, vinegar, parsley, sun dried tomatoes, rosemary, carrot, salt, garlic, mustard, cucumbers, lemon juice, olive oil, chive, pork, chicken, spinach (raw), pepper, bok choy, white rice, brown rice, soy sauce, chard, sugar, onions, basil"
+dish_1566838407,358.947601,558.0,test,"pineapple, scrambled eggs, sweet potato, berries, olive oil, watermelon"
+dish_1562099053,98.382996,37.0,test,cheese pizza
+dish_1558546663,330.734009,197.0,test,"spinach (raw), almonds, apple"
+dish_1568305257,837.147766,420.0,test,"turkey bacon, salt, bell peppers, mustard, olive oil, cucumbers, vinegar, scrambled eggs, garlic, radishes"
+dish_1564689108,203.66246,159.0,test,"chickpeas, salt, garlic, blueberries, pepper, pears, arugula, mustard, olive oil, parsley, almonds, vinegar, spinach (raw), lemon juice, carrot"
+dish_1565898158,240.425751,194.0,test,"cilantro, ginger, spinach (raw), jalapenos, lemon juice, lime, salt, onions, shallots, garlic, salmon, green beans, brown rice, olive oil, chili"
+dish_1558719994,768.873047,133.0,test,almonds
+dish_1558031302,56.98,74.0,test,potatoes
+dish_1560368464,349.449951,275.0,test,"olive oil, brown rice, vinegar, cherry tomatoes, honeydew melons, shallots, parsley, basil, lemon juice, onions, pork, pepper, garlic, broccoli, salt"
+dish_1563551194,471.643555,400.0,test,"olive oil, sweet potato, egg whites, bagels, greek yogurt, chia seeds, milk, cream cheese"
+dish_1559849412,352.641022,61.0,test,almonds
+dish_1560801773,13.5,54.0,test,cauliflower
+dish_1566502573,821.510193,487.0,test,"chive, bok choy, chicken, white rice, pork, arugula, spinach (raw), brown rice, chard, mustard, olive oil, garlic, cucumbers, sugar, rosemary, pepper, sun dried tomatoes, lemon juice, mustard greens, parsley, vinegar, corn on the cob, basil, onions, carrot, soy sauce, salt, chickpeas"
+dish_1568401261,530.393372,443.0,test,"salt, squash, carrot, avocado, tuna salad, olive oil"
+dish_1558461431,1.15,5.0,test,spinach (raw)
+dish_1562790824,437.071686,368.0,test,"salt, bell peppers, garlic, mustard, cucumbers, olive oil, vinegar, country rice, onions, green onions, fish, radishes"
+dish_1558718610,113.527,107.0,test,corn on the cob
+dish_1560975517,42.389999,99.0,test,"broccoli, caesar salad"
+dish_1558639787,24.75,99.0,test,cauliflower
+dish_1560203424,451.753998,138.0,test,"pepperoni pizza, brownies"
+dish_1562776497,291.832458,292.0,test,"pepper, olive oil, brussels sprouts, sweet potato, scrambled eggs, salt"
+dish_1560444869,14.040001,39.0,test,honeydew melons
+dish_1564773903,316.827545,336.0,test,"cherry tomatoes, lentils, salmon, arugula, pineapple, parsley, kale, olive oil, shallots, pepper, pickles, salt, mayonnaise, lemon juice, broccoli, garlic, chive"
+dish_1561661347,50.669998,132.0,test,"green beans, caesar salad"
+dish_1558722247,604.616028,343.0,test,"almonds, cauliflower, apple"
+dish_1565811091,504.400024,371.0,test,"broccoli, spinach (raw), carrot, chicken, goat cheese"
+dish_1557861216,0.0,1.0,test,plate only
+dish_1563220987,224.987503,110.0,test,"olive oil, arugula, pork, salt, onions, parsley, zucchini, rosemary, garlic, white rice"
+dish_1563984140,245.439987,472.0,test,egg whites
+dish_1562774099,51.993542,40.0,test,"raspberries, vinaigrette, mixed greens, granola, blackberries"
+dish_1560444892,39.540001,90.0,test,"honeydew melons, pineapple"
+dish_1561662814,23.243509,20.0,test,"olive oil, salt, lemon juice, onions, parsley, mixed greens, apple, millet, vinegar"
+dish_1558549413,682.15802,118.0,test,almonds
+dish_1561574368,22.0,50.0,test,caesar salad
+dish_1567007751,39.93,87.0,test,"berries, cantaloupe"
+dish_1558373159,1013.337036,334.0,test,"sausage, deprecated, almonds"
+dish_1557862738,319.779999,118.0,test,steak
+dish_1560444948,171.316879,231.0,test,"cucumbers, watermelon, pineapple, scrambled eggs, radishes, salt, garlic, honeydew melons, olive oil, bell peppers, mustard, vinegar"
+dish_1560367952,414.733154,221.0,test,"fish, spinach (raw), pizza, onions, country rice, olive oil, salt, garlic, green onions"
+dish_1568401302,716.47937,561.0,test,"fried rice, salt, squash, carrot, avocado, olive oil, tuna salad"
+dish_1558630288,7.106,11.0,test,garden salad
+dish_1563998513,757.505066,599.0,test,"chicken, pepper, cookies, brown rice, arugula, vinegar, oregano, tatsoi, olive oil, basil, cilantro, white wine, salt, roasted potatoes, garlic, shallots, cauliflower, mushroom, steak, jalapenos, cream, wheat berry, thyme, butter, rosemary, lemon juice, parsley"
+dish_1558544663,141.440002,208.0,test,oatmeal
+dish_1562691064,555.303711,501.0,test,"berries, fried rice, olive oil, pineapple, scrambled eggs, roasted potatoes, broccoli"
+dish_1559233715,83.599998,110.0,test,sweet potato
+dish_1566328724,275.549988,167.0,test,chicken
+dish_1559842047,153.690002,285.0,test,"broccoli, pears, mandarin oranges"
+dish_1560975572,96.990005,159.0,test,"caesar salad, wheat berry, broccoli"
+dish_1566328776,901.810059,436.0,test,"chicken, cherry tomatoes, pizza"
+dish_1566316681,116.762924,122.0,test,"sweet potato, olive oil"
+dish_1564687090,498.018677,416.0,test,"fish, millet, white rice, ketchup, steak, spinach (raw), jalapenos, onions, wheat berry, olive oil, bell peppers, cilantro, vinegar, kale, green beans, lime, shallots, salt"
+dish_1565894910,537.113037,179.0,test,"pizza, cheese pizza, cookies"
+dish_1561654326,59.79258,46.0,test,"vinaigrette, granola, blackberries, mixed greens, raspberries"
+dish_1565974375,459.849976,85.0,test,bacon
+dish_1560368506,462.933777,378.0,test,"brown rice, fish, shallots, honeydew melons, broccoli, lemon juice, parsley, pork, vinegar, cherry tomatoes, pepper, garlic, salt, country rice, basil, olive oil, onions, green onions"
+dish_1562085672,122.084,46.0,test,bread
+dish_1561148042,370.755463,245.0,test,"raspberries, ground turkey, cream, green beans, celery, chard, garlic, zucchini, almonds, olive oil, carrot, thyme, kale, salt, white rice, eggs, blueberries, mustard, arugula, vinegar, mushroom, onions, cheese pizza, chive"
+dish_1566328831,941.609985,500.0,test,"pizza, cherry tomatoes, chicken, pineapple, olives"
+dish_1558461692,231.240005,40.0,test,almonds
+dish_1565035715,15.6,39.0,test,onions
+dish_1566590056,815.647644,519.0,test,"tomatoes, pepper, millet, vinegar, tofu, jalapenos, mustard, olive oil, bell peppers, cherry tomatoes, chicken, chard, spinach (raw), pizza, cucumbers, onions, garlic, salt, figs"
+dish_1566590007,740.762024,457.0,test,"bell peppers, garlic, tomatoes, salt, onions, olive oil, pizza, pepper, tofu, jalapenos, spinach (raw), chicken, millet"
+dish_1558635400,25.0,100.0,test,cauliflower
+dish_1557937335,47.158001,38.0,test,yam
+dish_1564428144,205.212921,171.0,test,"garlic, shallots, parsley, salt, mustard, pecans, thyme, olive oil, blueberries, arugula, vinegar, chard, lemon juice, quinoa"
+dish_1558635618,220.253998,334.0,test,"corn on the cob, apple, white rice, cauliflower"
+dish_1565034635,124.089249,110.0,test,"cherry tomatoes, vinegar, chard, blueberries, cucumbers, salt, lettuce, walnuts, lime, pepper, arugula, olive oil, mustard, onions, mixed greens"
+dish_1566328805,927.809998,488.0,test,"cherry tomatoes, pizza, chicken, pineapple"
+dish_1565974409,688.649963,228.0,test,"chicken apple sausage, bacon"
+dish_1563478751,950.395081,545.0,test,"cream, mushroom, spinach (raw), olive oil, pasta, beef, wine, garlic, sour cream, onions, thyme, salt"
+dish_1564773876,258.327576,219.0,test,"cherry tomatoes, pepper, salmon, lentils, lemon juice, parsley, chive, broccoli, pickles, mayonnaise, kale, arugula, olive oil, salt, garlic, shallots"
+dish_1561148021,361.765411,216.0,test,"garlic, mushroom, chard, chive, olive oil, onions, raspberries, mustard, salt, cheese pizza, kale, white rice, eggs, cream, vinegar, arugula, thyme, blueberries, almonds, zucchini, ground turkey, celery, carrot"
+dish_1558030435,246.940002,221.0,test,"honeydew melons, potatoes, bacon"
+dish_1562617939,234.966125,133.0,test,"chickpeas, salt, mustard greens, olive oil, parsley, vinegar, arugula, pepper"
+dish_1563208459,186.485947,161.0,test,"raspberries, yam, sweet potato, olive oil, chicken apple sausage"
+dish_1563389626,498.620026,360.0,test,"salt, pepper, grilled chicken, carrot, olive oil, cherry tomatoes"
+dish_1566316757,448.382874,819.0,test,"sweet potato, egg whites, olive oil, salsa"
+dish_1558641320,211.589996,336.0,test,"apple, carrot, corn on the cob, cherry tomatoes"
+dish_1563909469,72.402824,64.0,test,"tomatoes, spinach (raw), vinegar, cucumbers, olive oil, mustard greens, mustard, garlic, salt"
+dish_1566850099,113.057968,112.0,test,"onions, cucumbers, olive oil, salt, mixed greens, lettuce, lime, cherry tomatoes, pepper, vinegar"
+dish_1558549605,97.5,75.0,test,white rice
+dish_1561578865,417.185303,246.0,test,"cheese, pasta, spinach (raw), olive oil, blueberries, salt, broccoli, pesto, vinegar, cherry tomatoes, pepper, arugula, chard, onions, mustard, cheese pizza, walnuts"
+dish_1561574428,84.002373,172.0,test,"walnuts, caesar salad, salt, mustard, olive oil, blueberries, chard, arugula, vinegar, pepper, cauliflower"
+dish_1562786103,93.081001,57.0,test,frozen yogurt
+dish_1566587102,213.599411,146.0,test,"chicken, millet, pepper, spinach (raw), jalapenos, olive oil, garlic, onions, salt, tomatoes, bell peppers"
+dish_1566502437,74.564041,64.0,test,"vinegar, spinach (raw), sun dried tomatoes, garlic, onions, cucumbers, mustard, salt, olive oil"
+dish_1560367980,421.465118,254.0,test,"asparagus, salt, onions, country rice, olive oil, green onions, pizza, spinach (raw), fish, garlic"
+dish_1565711570,603.827271,324.0,test,"salt, pepper, brussels sprouts, scrambled eggs, olive oil, hash browns, bacon"
+dish_1558639876,68.18,215.0,test,"carrot, cantaloupe, cauliflower"
+dish_1566838378,286.210022,482.0,test,"scrambled eggs, watermelon, berries, pineapple"
+dish_1557937037,25.969999,49.0,test,raspberries
+dish_1562008936,57.639999,131.0,test,caesar salad
+dish_1558376364,48.990002,71.0,test,grapes
+dish_1560801041,432.244263,292.0,test,"pork, zucchini, arugula, chicken breast, cherry tomatoes, rosemary, lemon juice, thyme, olive oil, onions, wheat berry, parmesan cheese, pepper, spinach (raw), cauliflower, garlic, chickpeas, white rice, salt, bulgur, parsley, kale"
+dish_1563897047,66.040001,127.0,test,egg whites
+dish_1560526552,359.240814,319.0,test,"salt, sausage, pineapple, blueberries, spinach (raw), parsley, mustard greens, potatoes, berries, tomatoes, scrambled eggs, vinegar, mustard, cucumbers, almonds, olive oil, garlic, carrot"
+dish_1562703408,311.209167,196.0,test,"onions, spinach (cooked), shallots, berries, salt, pizza, olive oil, vinegar, bok choy, millet, beef"
+dish_1562172600,263.599976,370.0,test,"egg whites, roasted potatoes"
+dish_1561574783,29.626781,24.0,test,"salt, mustard, blueberries, pepper, arugula, chard, vinegar, olive oil, walnuts"
+dish_1560444985,198.937866,264.0,test,"honeydew melons, pineapple, radishes, bok choy, vinegar, watermelon, yam, mustard, olive oil, cucumbers, garlic, bell peppers, salt, scrambled eggs"
+dish_1565035858,375.227997,531.0,test,"cherry tomatoes, chicken breast, watermelon, bell peppers, cauliflower, onions"
+dish_1565811061,380.320007,324.0,test,"chicken, carrot, spinach (raw), broccoli"
+dish_1559844490,108.360001,180.0,test,"grapes, mandarin oranges"
+dish_1558720097,30.34,74.0,test,carrot
+dish_1566851616,300.7789,248.0,test,"caesar salad, broccoli, cheese pizza, olive oil"
+dish_1561662190,117.318321,104.0,test,"salt, brown rice, mixed greens, olive oil, parsley, onions, lemon juice, vinegar, millet, apple"
+dish_1565030350,62.585663,62.0,test,"lettuce, mixed greens, lime, salt, cucumbers, onions, olive oil, vinegar, pepper, cherry tomatoes"
+dish_1562774129,73.083549,77.0,test,"berries, vinaigrette, granola, blackberries, mixed greens, raspberries"
+dish_1559849466,467.613037,262.0,test,"pears, almonds"
+dish_1561739212,134.01001,214.0,test,"berries, egg whites, sweet potato"
+dish_1563565454,350.788818,322.0,test,"carrot, cherry tomatoes, fish, chard, mushroom, wheat berry, ground turkey, thyme, bok choy, lemon juice, kale, arugula, salt, pecans, blueberries, mustard, eggs, corn on the cob, vinegar, cream, onions, celery, olive oil, parsley, chive, shallots, garlic, white rice"
+dish_1561661377,306.333679,294.0,test,"garlic, chard, brown rice, green beans, chicken, salt, carrot, caesar salad, parsley, chive, rosemary, basil, lemon juice, olive oil"
+dish_1559233570,16.83,51.0,test,strawberries
+dish_1558113941,296.890015,78.0,test,"mixed greens, almonds"
+dish_1558110385,52.869999,34.0,test,eggs
+dish_1566850031,616.771973,662.0,test,"olives, carrot, chicken, caesar dressing, cherry tomatoes, onions"
+dish_1562690886,20.611706,37.0,test,"broccoli, olive oil"
+dish_1563565323,229.530243,152.0,test,"eggs, corn on the cob, ground turkey, thyme, kale, celery, salt, carrot, white rice, mushroom, cream, onions, olive oil, chive, garlic"
+dish_1561739188,97.089996,143.0,test,"berries, sweet potato"
+dish_1564687046,374.793854,308.0,test,"white rice, salt, shallots, olive oil, onions, jalapenos, steak, green beans, bell peppers, millet, cilantro, kale, ketchup, vinegar, spinach (raw), fish, lime"
+dish_1563208412,62.400002,39.0,test,chicken apple sausage
+dish_1562790775,75.686295,40.0,test,"bell peppers, cucumbers, salt, mustard, garlic, olive oil, vinegar, radishes"
+dish_1565811139,902.200012,416.0,test,"carrot, goat cheese, olive oil, broccoli, spinach (raw), chicken"
+dish_1558641164,80.079994,154.0,test,apple
+dish_1558461607,87.629997,127.0,test,grapes
+dish_1559157454,34.564575,28.0,test,"arugula, chard, vinegar, pepper, walnuts, salt, mustard, olive oil, blueberries"
+dish_1561405389,265.983459,223.0,test,"white rice, chickpeas, soy sauce, arugula, ginger, spinach (raw), parsley, pears, broccoli, garlic, salt, pepper, vinegar, green beans, olive oil, lemon juice, green onions, chicken"
+dish_1560526514,183.252747,224.0,test,"potatoes, cucumbers, mustard greens, olive oil, almonds, carrot, berries, pineapple, blueberries, parsley, mustard, garlic, salt, tomatoes, spinach (raw), vinegar"
+dish_1560368019,436.965942,301.0,test,"pizza, salt, green onions, onions, olive oil, country rice, eggplant, spinach (raw), fish, asparagus, garlic"
+dish_1562703382,203.869995,145.0,test,"pizza, berries"
+dish_1563909507,117.925575,151.0,test,"mustard, garlic, tomatoes, salt, cucumbers, olive oil, mustard greens, spinach (raw), vinegar, green beans"
+dish_1566587143,354.399445,234.0,test,"bell peppers, chicken, tomatoes, onions, salt, olive oil, avocado, jalapenos, spinach (raw), pepper, garlic, millet"
+dish_1565811000,342.850006,225.0,test,"chicken, spinach (raw)"
+dish_1561393764,280.799988,182.0,test,"broccoli, scrambled eggs, bacon"
+dish_1565035802,69.200005,250.0,test,"onions, cherry tomatoes, cauliflower, bell peppers"
+dish_1558717604,73.839996,142.0,test,apple
+dish_1562168696,95.114838,141.0,test,"raspberries, vinaigrette, berries, granola, blackberries, mixed greens, honeydew melons"
+dish_1565035830,340.127991,414.0,test,"cherry tomatoes, chicken breast, bell peppers, cauliflower, onions"
+dish_1562788601,413.170135,287.0,test,"fish, vinegar, corn on the cob, brown rice, country rice, basil, green onions, salt, cherry tomatoes, pepper, pork, lemon juice, parsley, pilaf, olive oil, onions, garlic, broccoli, shallots"
+dish_1561405356,206.645203,176.0,test,"ginger, vinegar, olive oil, garlic, soy sauce, broccoli, green onions, salt, chicken, white rice, spinach (raw), green beans"
+dish_1557937079,146.069992,27.0,test,bacon
+dish_1562168648,41.594833,32.0,test,"vinaigrette, raspberries, mixed greens, granola, blackberries"
+dish_1558376734,206.76001,60.0,test,sausage
+dish_1563221086,328.277618,254.0,test,"onions, cranberries, arugula, cherry tomatoes, chicken breast, white rice, vinegar, apple, garlic, salt, parsley, zucchini, rosemary, olive oil, thyme, wheat berry, pork, spinach (raw), parmesan cheese, mustard, broccoli"
+dish_1564427406,305.370026,135.0,test,grilled chicken
+dish_1566414225,125.182129,88.0,test,"olive oil, quinoa"
+dish_1558635546,60.839996,117.0,test,apple
+dish_1565020867,255.804886,325.0,test,"egg whites, berries, bacon, sweet potato, olive oil"
+dish_1564773847,238.027573,161.0,test,"garlic, shallots, pepper, salmon, cherry tomatoes, olive oil, parsley, chive, lemon juice, pickles, mayonnaise, arugula, lentils, kale, salt"
+dish_1564675411,235.531006,308.0,test,"egg whites, turkey bacon"
+dish_1566851549,226.014999,85.0,test,cheese pizza
+dish_1566501594,508.048981,109.0,test,brownies
+dish_1558630325,751.541992,269.0,test,"apple, garden salad, almonds"
+dish_1560368570,555.932739,452.0,test,"honeydew melons, pepper, cherry tomatoes, lettuce, mixed greens, pork, mustard, olive oil, lemon juice, onions, carrot, broccoli, green onions, shallots, arugula, vinegar, brown rice, fish, pumpkin seeds, basil, parsley, country rice, salt, garlic"
+dish_1559844366,529.220032,192.0,test,"almonds, broccoli, grapes"
+dish_1559849497,521.433044,340.0,test,"almonds, pears, grapes"
+dish_1561741063,132.300003,135.0,test,cottage cheese
+dish_1560444931,112.660004,200.0,test,"watermelon, honeydew melons, pineapple, scrambled eggs"
+dish_1561577947,623.204285,424.0,test,"olive oil, basil, arugula, blueberries, vinegar, mustard, walnuts, white wine, salt, rosemary, oregano, cream, mushroom, wheat berry, chard, pepper, chicken, shallots, garlic, butter, lemon juice, thyme"
+dish_1564588859,183.586426,257.0,test,"egg whites, greek yogurt, milk, chia seeds"
+dish_1565898361,370.671448,202.0,test,"brown rice, ginger, vinegar, beef, salmon, spinach (cooked), millet, lime, onions, spinach (raw), jalapenos, bok choy, shallots, garlic, chili, cilantro, salt, lemon juice, olive oil"
+dish_1558718680,132.962997,23.0,test,almonds
+dish_1563996509,365.184875,316.0,test,"walnuts, cauliflower, oregano, arugula, mushroom, chard, wheat berry, garlic, shallots, thyme, cream, mustard, rosemary, white wine, chicken, pepper, vinegar, olive oil, blueberries, lemon juice, basil, salt, butter, roasted potatoes"
+dish_1564689078,72.360779,55.0,test,"almonds, olive oil, mustard, parsley, carrot, salt, blueberries, spinach (raw), vinegar"
+dish_1565894889,257.812988,74.0,test,"cheese pizza, cookies"
+dish_1562700496,31.0,124.0,test,cauliflower
+dish_1561574479,363.61377,293.0,test,"beef, walnuts, salt, onions, bok choy, olive oil, mustard, arugula, vinegar, blueberries, chard, millet, cauliflower, cheese pizza, spinach (cooked), caesar salad, shallots, pepper"
+dish_1556575327,103.300003,152.0,test,"celery, olives, brussels sprouts"
+dish_1562876531,66.066925,85.0,test,"pepper, chicken, wheat berry, lemon juice, basil, parsley, garlic, squash, spinach (raw), zucchini, rosemary, olive oil, thyme, caesar salad, salt"
+dish_1558113477,289.050018,50.0,test,almonds
+dish_1565986733,387.929382,287.0,test,"white rice, mushroom, ground turkey, chard, celery, wheat berry, onions, olive oil, cream, chive, garlic, salt, shallots, carrot, cherry tomatoes, fish, eggs, thyme, kale, parsley, lemon juice"
+dish_1560368395,49.320004,137.0,test,honeydew melons
+dish_1562790855,739.376465,507.0,test,"radishes, fish, cherry tomatoes, shallots, onions, mustard, parsley, garlic, basil, salt, pepper, pork, lemon juice, brown rice, country rice, cucumbers, olive oil, vinegar, bell peppers, broccoli, green onions"
+dish_1564428181,510.05069,320.0,test,"garlic, olive oil, parsley, pecans, lemon juice, salt, shallots, pepper, arugula, vinegar, chard, quinoa, thyme, pork, mustard, wheat berry, jalapenos, mayonnaise, carrot, cabbage, blueberries"
+dish_1563998279,565.005005,296.0,test,"chicken, cilantro, parsley, brown rice, mushroom, steak, wheat berry, thyme, basil, white wine, shallots, garlic, vinegar, pepper, arugula, jalapenos, oregano, cream, tatsoi, butter, rosemary, olive oil, lemon juice, salt, roasted potatoes"
+dish_1562963325,760.161926,379.0,test,"sugar, garlic, pepper, white rice, bok choy, pork, salt, cheese pizza, soy sauce, caesar salad"
+dish_1560444914,62.340004,166.0,test,"honeydew melons, pineapple, watermelon"
+dish_1560526530,245.280746,242.0,test,"berries, mustard greens, parsley, tomatoes, cucumbers, vinegar, almonds, olive oil, mustard, sausage, salt, carrot, potatoes, garlic, pineapple, spinach (raw), blueberries"
+dish_1564773976,516.089478,463.0,test,"cherry tomatoes, chicken breast, shallots, olive oil, mayonnaise, arugula, salmon, pepper, pickles, chive, olives, salt, garlic, broccoli, parsley, kale, lemon juice, lentils, pineapple"
+dish_1559578551,124.429993,23.0,test,bacon
+dish_1565986702,211.343994,204.0,test,"lemon juice, wheat berry, parsley, cherry tomatoes, fish, salt, garlic, shallots, chive, olive oil, chard"
+dish_1565118729,435.493286,248.0,test,"shallots, salt, kale, onions, olive oil, chard, vinegar, beef, spinach (cooked), millet, bok choy"
+dish_1557936555,149.279999,96.0,test,eggs
+dish_1558373074,73.839996,142.0,test,deprecated
+dish_1559849053,381.528015,125.0,test,"grapes, almonds"
+dish_1568401199,459.643372,343.0,test,"tuna salad, squash, olive oil, salt"
+dish_1559846688,82.832451,73.0,test,"vinegar, beets, arugula, onions, mustard, carrot, olive oil, salt, lettuce"
+dish_1564675380,87.331001,23.0,test,turkey bacon
+dish_1563996464,100.489189,146.0,test,"blueberries, vinegar, arugula, chard, pepper, olive oil, cauliflower, walnuts, salt, mustard"
+dish_1562774159,90.76355,129.0,test,"raspberries, vinaigrette, cantaloupe, granola, blackberries, mixed greens, berries"
+dish_1560801883,512.111267,315.0,test,"arugula, chicken breast, cherry tomatoes, spinach (raw), squash, wheat berry, parmesan cheese, garlic, rosemary, zucchini, parsley, salt, cauliflower, white rice, thyme, pepperoni pizza, pork, olive oil, onions"
+dish_1561574848,182.258301,155.0,test,"basil, feta cheese, pepper, shallots, cucumbers, olive oil, blueberries, wheat berry, vinegar, chard, chicken, cherry tomatoes, bell peppers, onions, mustard, white wine, lemon juice, cream, oregano, vinaigrette, olives, mushroom, arugula, walnuts, garlic, butter, salt, rosemary, lettuce, thyme"
+dish_1563551220,561.703552,558.0,test,"cream cheese, berries, greek yogurt, milk, chia seeds, bagels, egg whites, olive oil, sweet potato"
+dish_1563998244,259.479187,170.0,test,"roasted potatoes, white wine, basil, cream, oregano, pepper, arugula, mushroom, shallots, garlic, salt, butter, lemon juice, rosemary, olive oil, thyme, wheat berry, chicken"
+dish_1562009006,470.716644,323.0,test,"wheat berry, olive oil, jalapenos, pork, salt, pizza, cabbage, garlic, caesar salad, carrot, parsley, lemon juice, mayonnaise, pepper"
+dish_1560800951,102.825645,168.0,test,"parsley, cauliflower, kale, lemon juice, olive oil, pepper, bulgur, chickpeas, salt"
+dish_1557936599,22.049999,63.0,test,broccoli
+dish_1560801859,428.704285,262.0,test,"squash, onions, pepperoni pizza, arugula, parsley, garlic, white rice, cauliflower, rosemary, salt, zucchini, pork, olive oil"
+dish_1568401167,426.360016,228.0,test,tuna salad
+dish_1565020755,43.279999,8.0,test,bacon
+dish_1560526408,67.098175,51.0,test,"blueberries, parsley, mustard, salt, carrot, almonds, spinach (raw), vinegar, olive oil"
+dish_1564427455,354.26004,218.0,test,"grilled chicken, olives, cherry tomatoes"
+dish_1558375667,687.939026,119.0,test,almonds
+dish_1557937715,20.669998,39.0,test,raspberries
+dish_1562009894,244.80722,200.0,test,"goat cheese, olives, garlic, vinegar, brown rice, olive oil, mustard, salt, pears, mixed greens"
+dish_1560526447,88.592773,70.0,test,"salt, carrot, cucumbers, almonds, mustard greens, olive oil, mustard, parsley, vinegar, spinach (raw), blueberries, garlic, tomatoes"
+dish_1563551164,339.756073,270.0,test,"bagels, sweet potato, olive oil, egg whites, cream cheese"
+dish_1568401233,490.393372,418.0,test,"salt, squash, carrot, tuna salad, olive oil"
+dish_1562703447,384.426239,259.0,test,"salt, spinach (cooked), vinegar, millet, berries, beef, shallots, mixed greens, onions, olive oil, pizza, lemon juice, parsley, bok choy, apple"
+dish_1558030383,140.660004,26.0,test,bacon
+dish_1561663541,124.32,112.0,test,brown rice
+dish_1560975491,37.84,86.0,test,caesar salad
+dish_1564427430,345.620026,170.0,test,"grilled chicken, olives"
+dish_1565898331,155.993118,100.0,test,"spinach (raw), olive oil, lime, cilantro, garlic, shallots, chili, salt, lemon juice, ginger, salmon, brown rice, jalapenos, onions"
+dish_1567785622,30.779999,54.0,test,berries
+dish_1562099134,271.641266,188.0,test,"eggplant, chicken thighs, mushroom, vinegar, cherry tomatoes, lime, mixed greens, spinach (cooked), garlic, shallots, lemon juice, onions, olive oil, pepper, quinoa, wine, carrot, cheese pizza, salt, lettuce, cucumbers, squash"
+dish_1558461760,10.98,61.0,test,cherry tomatoes
+dish_1558030182,67.759995,88.0,test,potatoes
+dish_1564689168,352.946991,339.0,test,"lime, parsley, blueberries, vinegar, arugula, mustard, onions, almonds, mixed greens, carrot, salt, pears, garlic, pepper, spinach (raw), tofu, lemon juice, cucumbers, olive oil, chickpeas, cherry tomatoes, lettuce"
+dish_1562963246,324.39798,122.0,test,cheese pizza
+dish_1565896745,368.540344,244.0,test,"pepper, arugula, salt, garlic, walnuts, cauliflower, vinegar, steak, chard, blueberries, wheat berry, olive oil, kale, mustard, lime"
+dish_1560526472,113.672775,114.0,test,"salt, carrot, tomatoes, olive oil, almonds, mustard, parsley, mustard greens, vinegar, blueberries, spinach (raw), cucumbers, berries, garlic"
+dish_1561578839,362.154694,214.0,test,"vinegar, mustard, cheese pizza, salt, walnuts, broccoli, pepper, olive oil, chard, arugula, blueberries"
+dish_1557862783,442.97998,258.0,test,"cauliflower, steak, chicken"
+dish_1565711527,484.807251,302.0,test,"salt, pepper, brussels sprouts, scrambled eggs, olive oil, hash browns"
+dish_1565123881,406.821747,515.0,test,"caesar salad, olive oil, onions, cheese pizza, zucchini, spinach (cooked), millet, shallots, bok choy, salt, beef, chayote squash, vinegar"
+dish_1558375833,317.032013,92.0,test,sausage
+dish_1565898432,450.224976,282.0,test,"shallots, blueberries, arugula, green beans, ginger, spinach (raw), brown rice, jalapenos, chard, olive oil, mustard, walnuts, chili, lime, garlic, cilantro, salmon, bok choy, beef, vinegar, pepper, lemon juice, onions, salt, spinach (cooked), millet"
+dish_1562788536,245.132004,190.0,test,"pilaf, corn on the cob"
+dish_1563565508,403.862,387.0,test,"ground turkey, vinegar, celery, onions, parmesan cheese, thyme, carrot, salt, white rice, arugula, parsley, caesar dressing, olive oil, chive, eggs, bok choy, cream, mushroom, chard, kale, garlic, fish, cherry tomatoes, wheat berry, blueberries, lemon juice, corn on the cob, mustard, pecans, shallots, croutons"
+dish_1565811025,361.050018,277.0,test,"spinach (raw), chicken, broccoli"
+dish_1566851584,286.294983,222.0,test,"caesar salad, cheese pizza"
+dish_1565020926,398.496124,489.0,test,"olive oil, sweet potato, grapes, berries, greek yogurt, egg whites, chia seeds, milk, bacon"
+dish_1566416701,198.53717,122.0,test,"garlic, mushroom, wheat berry, olive oil, butter, salt, shallots, white wine, pepper, arugula, cream, oregano, thyme, basil, rosemary, lemon juice, chicken"
+dish_1565034681,323.553284,185.0,test,"walnuts, pepper, chard, blueberries, cucumbers, lime, salt, lettuce, mustard, cheese pizza, cherry tomatoes, vinegar, arugula, olive oil, pizza, onions, mixed greens"
+dish_1565638515,198.970978,165.0,test,"white rice, garlic, onions, zucchini, parsley, olive oil, rosemary, pork, green beans, arugula, salt"
+dish_1560456305,26.391596,21.0,test,"mixed greens, lettuce, pumpkin seeds, mustard, salt, olive oil, vinegar, arugula, carrot"
+dish_1562876494,40.10693,26.0,test,"pepper, chicken, squash, wheat berry, spinach (raw), zucchini, lemon juice, rosemary, basil, olive oil, garlic, thyme, salt, parsley"
+dish_1558376984,671.67804,350.0,test,"almonds, deprecated, sausage, mixed greens, grapes"
+dish_1561739265,292.040009,308.0,test,"sweet potato, hash browns, broccoli, egg whites, berries"
+dish_1559850314,296.617004,100.0,test,"almonds, orange"
+dish_1566920339,449.531708,730.0,test,"egg whites, sweet potato, olive oil"
+dish_1560801829,256.89563,178.0,test,"squash, olive oil, pepperoni pizza, salt, cauliflower"
+dish_1565117429,390.872986,147.0,test,cheese pizza
+dish_1564689138,268.266998,223.0,test,"garlic, onions, lemon juice, mustard, olive oil, almonds, mixed greens, lime, cherry tomatoes, pepper, cucumbers, spinach (raw), blueberries, vinegar, arugula, parsley, lettuce, salt, carrot, chickpeas, pears"
+dish_1563897938,54.099998,10.0,test,bacon
+dish_1558376437,13.26,39.0,test,cantaloupe
+dish_1560367904,76.023148,69.0,test,"olive oil, garlic, salt, green onions, onions, fish, country rice"
+dish_1561661324,33.0,75.0,test,caesar salad
+dish_1564588919,335.944183,452.0,test,"milk, greek yogurt, egg whites, blueberries, sweet potato, olive oil, chia seeds"
+dish_1558641253,116.709999,110.0,test,corn on the cob
+dish_1558031133,136.51001,110.0,test,yam
+dish_1562700593,385.773926,384.0,test,"chive, apple, millet, cauliflower, pepper, vinegar, shallots, onions, snow peas, olive oil, lemon juice, mixed greens, artichokes, spinach (cooked), fish, corn, lentils, arugula, parsley, bok choy, garlic, salt, beef"
+dish_1558376212,300.612,52.0,test,almonds
+dish_1565898230,780.202026,500.0,test,"garlic, bell peppers, beef, cherry tomatoes, brown rice, ginger, olive oil, vinegar, spinach (cooked), lime, shallots, bok choy, salmon, millet, vinaigrette, jalapenos, spinach (raw), green beans, feta cheese, cucumbers, lettuce, cilantro, lemon juice, onions, salt, chili, olives"
+dish_1561574394,61.502373,82.0,test,"walnuts, caesar salad, mustard, olive oil, vinegar, blueberries, chard, arugula, pepper, salt"
+dish_1564160043,245.0,98.0,test,bagels
+dish_1566501575,251.693985,54.0,test,brownies
+dish_1558722125,497.166016,86.0,test,almonds
+dish_1558719570,74.360001,143.0,test,apple
+dish_1558546434,2.53,11.0,test,spinach (raw)
+dish_1558641200,3.28,8.0,test,carrot
+dish_1561578775,295.148987,111.0,test,cheese pizza
+dish_1563898019,343.977386,237.0,test,"bacon, chia seeds, greek yogurt, scrambled eggs, milk"
+dish_1561667207,249.444839,121.0,test,"garlic, salt, sugar, bok choy, pork, pepper, white rice, soy sauce"
+dish_1567785778,303.507507,310.0,test,"pineapple, bell peppers, berries, cucumbers, salt, mustard, olive oil, garlic, greek yogurt, vinegar, radishes, milk, chia seeds, sweet potato"
+dish_1568305198,311.354004,82.0,test,turkey bacon
+dish_1558639440,60.32,116.0,test,apple
+dish_1558630176,73.839996,142.0,test,apple
+dish_1558375732,45.540001,66.0,test,grapes
+dish_1567007848,100.300003,243.0,test,"watermelon, raspberries, berries, cantaloupe, pineapple"
+dish_1566589933,89.060005,122.0,test,tofu
+dish_1563565289,93.367996,88.0,test,corn on the cob
+dish_1561577848,413.34787,254.0,test,"salt, white wine, cream, oregano, arugula, lemon juice, olive oil, pepper, chicken, mushroom, wheat berry, butter, rosemary, thyme, shallots, garlic, basil"
+dish_1566838286,72.5,145.0,test,pineapple
+dish_1558630207,670.596008,116.0,test,almonds
+dish_1558113430,7.84,28.0,test,mixed greens
+dish_1565123783,93.064995,35.0,test,cheese pizza
+dish_1565638478,47.615753,91.0,test,"green beans, olive oil"
+dish_1558549806,781.958008,203.0,test,"almonds, white rice, spinach (raw)"
+dish_1561654374,326.35553,251.0,test,"blackberries, mixed greens, raspberries, scrambled eggs, brussels sprouts, olive oil, pepper, salt, vinaigrette, granola"
+dish_1561667238,268.80484,165.0,test,"caesar salad, salt, sugar, garlic, soy sauce, bok choy, white rice, pork, pepper"
+dish_1560203400,293.279999,104.0,test,pepperoni pizza
+dish_1565030391,609.333923,313.0,test,"white rice, garlic, orange juice, onions, cucumbers, kale, green onions, lettuce, soy sauce, pepper, cherry tomatoes, beef, vinegar, olive oil, broccoli, lime, salt, chili, mixed greens"
+dish_1558635489,78.514,74.0,test,corn on the cob
+dish_1560367926,408.523132,194.0,test,"onions, fish, garlic, salt, green onions, olive oil, pizza, country rice"
+dish_1566414342,846.367065,552.0,test,"garlic, pepper, mushroom, oregano, cream, wheat berry, butter, basil, salt, shallots, white wine, chicken, quinoa, arugula, thyme, olive oil, rosemary, lemon juice, roasted potatoes"
+dish_1561654392,494.065491,282.0,test,"olive oil, bacon, raspberries, salt, mixed greens, granola, blackberries, vinaigrette, pepper, scrambled eggs, brussels sprouts"
+dish_1558718649,25.84,76.0,test,cantaloupe
+dish_1562788506,114.587997,108.0,test,corn on the cob
+dish_1559849020,46.23,67.0,test,grapes
+dish_1567007719,14.28,42.0,test,cantaloupe
+dish_1562172643,734.269958,457.0,test,"egg whites, roasted potatoes, bacon"
+dish_1568305225,428.667786,144.0,test,"bell peppers, garlic, salt, cucumbers, mustard, olive oil, vinegar, turkey bacon, radishes"
+dish_1562009810,119.880005,108.0,test,brown rice
+dish_1562168800,237.524826,242.0,test,"roasted potatoes, mixed greens, berries, raspberries, honeydew melons, vinaigrette, granola, blackberries"
+dish_1560801020,346.339966,250.0,test,"cauliflower, garlic, spinach (raw), parmesan cheese, wheat berry, chickpeas, pepper, chicken breast, cherry tomatoes, thyme, lemon juice, olive oil, parsley, kale, bulgur, salt"
+dish_1558639412,32.98,97.0,test,cantaloupe
+dish_1566849862,77.049995,67.0,test,olives
+dish_1561654346,79.195488,84.0,test,"olive oil, vinaigrette, pepper, mixed greens, granola, blackberries, salt, raspberries, brussels sprouts"
+dish_1560801797,25.655659,96.0,test,"olive oil, squash, salt, cauliflower"
+dish_1562776465,173.432449,212.0,test,"salt, pepper, sweet potato, olive oil, brussels sprouts"
+dish_1565896662,19.380001,57.0,test,"chard, kale"
+dish_1558545738,73.839996,142.0,test,apple
+dish_1565123845,268.661774,201.0,test,"olive oil, zucchini, onions, cheese pizza, spinach (cooked), shallots, millet, bok choy, salt, beef, chayote squash, vinegar"
+dish_1558546558,254.364014,44.0,test,almonds
+dish_1565898193,291.914032,268.0,test,"brown rice, jalapenos, green beans, salmon, vinaigrette, olives, cilantro, lime, garlic, lemon juice, bell peppers, olive oil, feta cheese, spinach (raw), ginger, cherry tomatoes, shallots, chili, salt, lettuce, onions, cucumbers"
+dish_1566316726,409.522888,685.0,test,"egg whites, olive oil, sweet potato"
+dish_1567785654,51.779999,96.0,test,"berries, pineapple"
+dish_1565711498,246.827271,229.0,test,"salt, pepper, brussels sprouts, scrambled eggs, olive oil"
+dish_1561578800,338.354706,146.0,test,"cheese pizza, salt, mustard, olive oil, blueberries, arugula, chard, vinegar, pepper, walnuts"
+dish_1561662869,284.34552,192.0,test,"basil, chicken, apple, chard, brown rice, lemon juice, rosemary, onions, salt, chive, millet, corn on the cob, vinegar, parsley, garlic, olive oil, carrot, mixed greens"
+dish_1559233627,64.919998,12.0,test,bacon
+dish_1563551105,194.399994,72.0,test,"cream cheese, bagels"
+dish_1560456326,206.872757,138.0,test,"thyme, zucchini, lemon juice, salt, garlic, rosemary, parsley, chicken, vinegar, arugula, pepper, wheat berry, olive oil, squash, basil, mustard, lettuce, mixed greens, pumpkin seeds, carrot, spinach (raw)"
+dish_1563566965,370.827026,286.0,test,"salt, parsley, wild rice, blueberries, olive oil, arugula, chard, mustard, pecans, vinegar, mustard greens, chickpeas, garlic, pepper"
+dish_1561574456,203.657364,217.0,test,"caesar salad, walnuts, cheese pizza, salt, mustard, vinegar, blueberries, arugula, chard, olive oil, pepper, cauliflower"
+dish_1562776428,33.69978,66.0,test,"brussels sprouts, salt, pepper, olive oil"
+dish_1558110335,37.869999,7.0,test,bacon
+dish_1562774206,298.76355,272.0,test,"mixed greens, raspberries, berries, scrambled eggs, roasted potatoes, vinaigrette, cantaloupe, blackberries, granola"
+dish_1559849537,549.52301,393.0,test,"grapes, pears, mandarin oranges, almonds"
+dish_1559233756,189.850006,222.0,test,"strawberries, bacon, sweet potato, pineapple"
+dish_1559850338,307.117004,130.0,test,"almonds, orange, broccoli"
+dish_1562788568,289.203369,230.0,test,"garlic, pilaf, green onions, onions, country rice, olive oil, salt, corn on the cob, fish"
+dish_1558031237,31.620001,93.0,test,cantaloupe
+dish_1558720133,14.25,57.0,test,cauliflower
+dish_1558031394,237.410004,318.0,test,"cantaloupe, deprecated, potatoes, yam"
+dish_1559157919,37.094574,39.0,test,"pepper, spinach (raw), arugula, blueberries, vinegar, chard, mustard, olive oil, walnuts, salt"
+dish_1567785739,168.576462,177.0,test,"salt, bell peppers, garlic, cucumbers, olive oil, mustard, sweet potato, vinegar, berries, pineapple, radishes"
+dish_1557937615,6.93,21.0,test,strawberries
+dish_1558641287,11.52,64.0,test,cherry tomatoes
+dish_1565896701,294.47345,184.0,test,"chard, olive oil, kale, salt, lime, garlic, cauliflower, steak, wheat berry"
+dish_1560975601,233.935638,253.0,test,"broccoli, hominy, parsley, salt, chicken thighs, olive oil, chili, jalapenos, wheat berry, cabbage, garlic, tomatoes, lemon juice, caesar salad, lime, bell peppers"
+dish_1564689219,506.847046,474.0,test,"cherry tomatoes, spinach (raw), vinegar, almonds, olive oil, parsley, lemon juice, salt, carrot, mixed greens, chickpeas, garlic, pepper, arugula, lentils, blueberries, tofu, onions, mustard, cucumbers, pears, lettuce, lime"
+dish_1565020796,90.599998,99.0,test,"egg whites, bacon"
+dish_1566414412,920.120422,658.0,test,"shallots, olive oil, garlic, lemon juice, basil, cream, wheat berry, mushroom, arugula, cherry tomatoes, quinoa, chicken, pepper, bell peppers, white wine, lettuce, feta cheese, roasted potatoes, onions, butter, thyme, rosemary, cucumbers, olives, oregano, vinaigrette, salt"
+dish_1558639482,30.768999,29.0,test,corn on the cob
+dish_1563909580,544.311523,361.0,test,"mustard greens, cucumbers, tomatoes, salt, mustard, garlic, fried rice, cheese pizza, vinegar, spinach (raw), green beans, olive oil"
+dish_1566838317,114.199997,284.0,test,"watermelon, pineapple"
+dish_1566920304,296.399994,570.0,test,egg whites
+dish_1558114284,162.230011,316.0,test,"deprecated, grapes, cantaloupe"
+dish_1567785709,131.250626,138.0,test,"radishes, berries, salt, garlic, olive oil, vinegar, cucumbers, mustard, pineapple, bell peppers"
+dish_1558639818,20.059999,59.0,test,cantaloupe
+dish_1558722207,83.199997,160.0,test,apple
+dish_1558722171,24.25,97.0,test,cauliflower
+dish_1561405411,332.063477,282.0,test,"green beans, broccoli, salt, pears, chicken, lemon juice, vinegar, arugula, spinach (raw), parsley, olive oil, garlic, soy sauce, green onions, chickpeas, pepper, couscous, white rice, ginger"
+dish_1559841979,39.289997,85.0,test,"broccoli, mandarin oranges"
+dish_1566328745,282.029999,203.0,test,"chicken, cherry tomatoes"
+dish_1558376801,4.2,15.0,test,mixed greens
+dish_1558376483,735.030029,270.0,test,"cantaloupe, almonds, grapes, sausage"
+dish_1561662842,263.125488,172.0,test,"apple, vinegar, parsley, onions, carrot, salt, chive, chicken, millet, garlic, chard, brown rice, lemon juice, rosemary, olive oil, basil, mixed greens"
+dish_1562963289,349.917969,180.0,test,"caesar salad, cheese pizza"
+dish_1561147967,177.980042,85.0,test,"chard, vinegar, mustard, olive oil, carrot, salt, raspberries, cheese pizza, blueberries, arugula, almonds"
+dish_1563897087,102.440002,231.0,test,"broccoli, egg whites"
+dish_1559157777,2.53,11.0,test,spinach (raw)
+dish_1565020822,180.56488,193.0,test,"olive oil, egg whites, sweet potato, bacon"
+dish_1561662160,41.838322,36.0,test,"lemon juice, olive oil, onions, mixed greens, salt, apple, millet, parsley, vinegar"
+dish_1566589967,381.661957,322.0,test,"onions, olive oil, garlic, bell peppers, salt, tomatoes, pepper, millet, chicken, spinach (raw), jalapenos, tofu"
+dish_1565118700,16.66,49.0,test,"chard, kale"
+dish_1560800988,314.865662,230.0,test,"pepper, cauliflower, chickpeas, salt, bulgur, olive oil, kale, lemon juice, parsley"
+dish_1563294987,97.379997,18.0,test,bacon
+dish_1565117463,435.312988,248.0,test,"caesar salad, cheese pizza"
+dish_1567007783,50.0,106.0,test,"cantaloupe, berries, raspberries"
+dish_1560456348,210.282761,149.0,test,"parsley, pumpkin seeds, garlic, olive oil, thyme, zucchini, spinach (raw), vinegar, pepper, salt, mixed greens, carrot, green beans, lemon juice, mustard, arugula, rosemary, wheat berry, squash, chicken, basil, lettuce"
+dish_1566849987,562.969971,540.0,test,"olives, carrot, chicken, cherry tomatoes, onions"
+dish_1563218408,245.339996,87.0,test,pepperoni pizza
+dish_1565898128,209.030762,134.0,test,"shallots, garlic, salmon, cilantro, onions, lime, olive oil, ginger, jalapenos, brown rice, spinach (raw), salt, lemon juice, chili"
+dish_1558031351,12.3,41.0,test,deprecated
+dish_1565123816,250.916733,110.0,test,"vinegar, millet, bok choy, beef, cheese pizza, salt, spinach (cooked), shallots, onions, olive oil"
+dish_1563996441,80.239189,65.0,test,"blueberries, arugula, pepper, chard, vinegar, walnuts, salt, mustard, olive oil"
+dish_1564773942,491.939545,442.0,test,"garlic, salmon, cherry tomatoes, chicken breast, mayonnaise, chive, broccoli, shallots, pineapple, pepper, pickles, arugula, lentils, olive oil, kale, parsley, lemon juice, salt"
+dish_1558376768,74.360001,143.0,test,deprecated
+dish_1560444967,197.377884,252.0,test,"garlic, cucumbers, olive oil, mustard, honeydew melons, salt, bell peppers, yam, scrambled eggs, pineapple, radishes, watermelon, vinegar"
+dish_1559844323,518.369995,161.0,test,"grapes, almonds"
+dish_1561741090,161.540009,221.0,test,"cottage cheese, cantaloupe"
+dish_1561393715,17.15,49.0,test,broccoli
+dish_1566587182,531.260986,377.0,test,"pepper, millet, avocado, spinach (raw), vinegar, olive oil, onions, bell peppers, salt, garlic, cherry tomatoes, chicken, jalapenos, mustard, celery root, mixed greens, tomatoes"
+dish_1563389548,438.828003,194.0,test,grilled chicken
+dish_1558639526,31.98,78.0,test,carrot
+dish_1561663606,474.503387,347.0,test,"garlic, carrot, parsley, olive oil, basil, rosemary, lemon juice, brown rice, chard, salt, corn on the cob, chicken, chive"
+dish_1557936645,11.88,36.0,test,strawberries
+dish_1559844272,462.480011,80.0,test,almonds
+dish_1563305513,606.251953,228.0,test,cheese pizza
+dish_1567007814,73.0,152.0,test,"pineapple, berries, raspberries, cantaloupe"
+dish_1565118782,557.521606,353.0,test,"shallots, salt, kale, olive oil, onions, chard, vinegar, beef, apple, mixed greens, spinach (cooked), lemon juice, parsley, bok choy, millet"
+dish_1559578599,229.97998,193.0,test,"bacon, strawberries, sweet potato"
+dish_1558718906,282.580017,247.0,test,"corn on the cob, cantaloupe, cauliflower, almonds"
+dish_1564428102,133.219666,107.0,test,"salt, garlic, olive oil, mustard, pecans, chard, arugula, vinegar, blueberries"
+dish_1560526490,141.67276,170.0,test,"parsley, cucumbers, blueberries, mustard greens, almonds, olive oil, mustard, spinach (raw), pineapple, salt, carrot, tomatoes, garlic, berries, vinegar"
+dish_1561147944,42.371025,34.0,test,"olive oil, mustard, carrot, salt, raspberries, almonds, arugula, vinegar, chard, blueberries"
+dish_1561393741,188.830002,165.0,test,"broccoli, scrambled eggs"
+dish_1562703345,154.279999,58.0,test,pizza
+dish_1559239369,130.919998,276.0,test,"berries, spinach (raw), orange"
+dish_1560456370,258.382751,186.0,test,"green beans, garlic, zucchini, lemon juice, pumpkin seeds, salt, thyme, carrot, chicken, rosemary, basil, vinegar, spinach (raw), white rice, olive oil, squash, parsley, mustard, lettuce, mixed greens, pepper, wheat berry, arugula"
+dish_1566851704,461.160156,348.0,test,"quinoa, cabbage, pork, lemon juice, thyme, broccoli, cheese pizza, pepper, wheat berry, mayonnaise, jalapenos, arugula, parsley, olive oil, carrot, salt, garlic, caesar salad, shallots"
+dish_1558110297,29.07,51.0,test,berries
+dish_1559239256,60.16,128.0,test,orange
+dish_1562168673,56.354836,73.0,test,"mixed greens, blackberries, raspberries, honeydew melons, vinaigrette, granola"
+dish_1563565415,303.477142,284.0,test,"lemon juice, parsley, cherry tomatoes, eggs, corn on the cob, mushroom, thyme, kale, carrot, garlic, bok choy, fish, shallots, ground turkey, cream, onions, celery, olive oil, wheat berry, chive, chard, salt, white rice"
+dish_1559844458,55.889999,81.0,test,grapes
+dish_1564588820,81.119995,156.0,test,egg whites
+dish_1563984199,322.679993,670.0,test,"egg whites, cantaloupe, pineapple"
+dish_1559849097,495.928009,325.0,test,"almonds, pears, grapes"
+dish_1563898107,440.69339,424.0,test,"raspberries, greek yogurt, blueberries, bacon, pineapple, milk, chia seeds, scrambled eggs"
+dish_1563984296,436.337067,871.0,test,"egg whites, olive oil, salsa, cantaloupe, sweet potato, pineapple"
+dish_1562099157,277.531311,207.0,test,"cheese pizza, carrot, garlic, olive oil, quinoa, shallots, cherry tomatoes, vinegar, squash, chicken thighs, eggplant, pepper, lettuce, lime, mixed greens, green beans, onions, lemon juice, cucumbers, mushroom, wine, salt, spinach (cooked)"
+dish_1560800918,70.825645,40.0,test,"parsley, pepper, chickpeas, bulgur, salt, lemon juice, kale, olive oil"
+dish_1565711453,198.320007,134.0,test,scrambled eggs
+dish_1561739160,34.77,61.0,test,berries
+dish_1558372948,687.939026,119.0,test,almonds
+dish_1561405332,18.549999,53.0,test,broccoli
+dish_1563221025,245.445801,123.0,test,"salt, white rice, parmesan cheese, pork, spinach (raw), arugula, parsley, garlic, chicken breast, cherry tomatoes, wheat berry, onions, rosemary, zucchini, thyme, olive oil"
+dish_1565638550,277.656799,215.0,test,"salt, pork, wheat berry, arugula, parsley, olive oil, chicken breast, white rice, green beans, onions, spinach (raw), zucchini, rosemary, parmesan cheese, garlic, thyme, cherry tomatoes"
+dish_1560445004,339.5979,290.0,test,"bell peppers, olive oil, mustard, cucumbers, vinegar, watermelon, scrambled eggs, bok choy, bacon, salt, garlic, honeydew melons, pineapple, yam, radishes"
+dish_1566850142,464.951172,284.0,test,"cabbage, lime, garlic, lettuce, carrot, olive oil, parsley, vinegar, jalapenos, cherry tomatoes, salt, mixed greens, lemon juice, cucumbers, onions, mayonnaise, wheat berry, pork, pepper"
+dish_1557937758,106.782997,128.0,test,"blackberries, strawberries, yam, raspberries, eggs"
+dish_1563295016,127.879997,79.0,test,"bacon, pineapple"
+dish_1558110478,205.438995,161.0,test,"eggs, berries, bacon, yam"
+dish_1558376938,51.060001,74.0,test,grapes
+dish_1566849955,147.169998,288.0,test,"olives, onions, cherry tomatoes, carrot"
+dish_1558373008,251.558014,73.0,test,sausage
+dish_1566838351,190.009995,417.0,test,"berries, watermelon, pineapple"
+dish_1563566909,222.530014,187.0,test,wild rice
+dish_1557937157,355.25,271.0,test,"strawberries, broccoli, raspberries, eggs, bacon"
+dish_1558030289,38.52,107.0,test,honeydew melons
+dish_1559233445,24.5,49.0,test,pineapple
+dish_1563898084,419.493378,384.0,test,"bacon, milk, greek yogurt, blueberries, scrambled eggs, pineapple, chia seeds"
+dish_1557937427,26.434999,17.0,test,eggs
+dish_1565034661,219.813263,146.0,test,"lime, walnuts, mustard, olive oil, cucumbers, arugula, pepper, cherry tomatoes, lettuce, salt, mixed greens, onions, blueberries, vinegar, chard, cheese pizza"
+dish_1557862696,19.25,77.0,test,cauliflower
+dish_1559841950,11.2,32.0,test,broccoli
+dish_1559238993,61.559998,108.0,test,berries
+dish_1558639849,23.369999,57.0,test,carrot
+dish_1561574815,74.852959,89.0,test,"olive oil, blueberries, vinaigrette, walnuts, salt, cucumbers, onions, olives, feta cheese, arugula, vinegar, chard, pepper, cherry tomatoes, bell peppers, lettuce, mustard"
+dish_1558639555,156.049011,320.0,test,"cantaloupe, corn on the cob, carrot, apple"
+dish_1563551134,246.919983,173.0,test,"bagels, cream cheese, egg whites"
+dish_1558376874,335.298004,58.0,test,almonds
+dish_1565638599,368.698364,279.0,test,"parmesan cheese, arugula, white rice, garlic, parsley, onions, olive oil, green beans, pork, wheat berry, spinach (raw), chicken breast, cherry tomatoes, quinoa, salt, rosemary, zucchini, thyme"
+dish_1566502472,132.919037,119.0,test,"sun dried tomatoes, garlic, olive oil, mustard, cucumbers, vinegar, spinach (raw), onions, corn on the cob, salt"
+dish_1562691000,326.621704,349.0,test,"olive oil, pineapple, berries, broccoli, scrambled eggs"
+dish_1563389600,451.428009,264.0,test,"grilled chicken, cherry tomatoes"
+dish_1561662926,288.335541,213.0,test,"millet, rosemary, parsley, brown rice, lemon juice, vinegar, corn on the cob, garlic, salt, apple, chicken, chard, onions, basil, olive oil, mixed greens, carrot, chive"
+dish_1565898402,384.799225,229.0,test,"garlic, salmon, green beans, vinegar, ginger, jalapenos, spinach (raw), onions, lime, shallots, cilantro, millet, bok choy, spinach (cooked), brown rice, beef, olive oil, lemon juice, salt, chili"
+dish_1566851677,354.773834,296.0,test,"quinoa, broccoli, salt, arugula, parsley, lemon juice, garlic, olive oil, caesar salad, thyme, shallots, cheese pizza"
+dish_1565020895,348.126129,416.0,test,"olive oil, bacon, egg whites, berries, milk, chia seeds, greek yogurt, sweet potato"
+dish_1565035746,43.099998,149.0,test,"onions, cauliflower"
+dish_1561663580,432.063416,307.0,test,"chicken, chard, brown rice, salt, parsley, olive oil, rosemary, basil, lemon juice, chive, garlic, carrot"
+dish_1557862345,103.949997,63.0,test,chicken
+dish_1562774180,164.083557,181.0,test,"cantaloupe, raspberries, blackberries, mixed greens, roasted potatoes, granola, vinaigrette, berries"
+dish_1563565354,272.315186,193.0,test,"shallots, fish, corn on the cob, mushroom, ground turkey, cream, olive oil, thyme, onions, lemon juice, salt, parsley, carrot, white rice, cherry tomatoes, eggs, chard, wheat berry, kale, celery, chive, garlic"
+dish_1558718587,10.25,41.0,test,cauliflower
+dish_1558110436,85.629005,69.0,test,yam
+dish_1564588889,234.494431,346.0,test,"egg whites, blueberries, greek yogurt, chia seeds, milk"
+dish_1562009934,434.914429,369.0,test,"quinoa, mixed greens, garlic, parsley, mustard, lemon juice, brown rice, arugula, vinegar, olives, shallots, pears, salt, goat cheese, thyme, olive oil"
+dish_1562690917,69.061707,122.0,test,"broccoli, olive oil, berries"
+dish_1557937574,5.59,13.0,test,blackberries
+dish_1564773826,10.08,56.0,test,cherry tomatoes
+dish_1563984167,291.679993,608.0,test,"egg whites, cantaloupe"
+dish_1563566939,286.027252,238.0,test,"vinegar, blueberries, wild rice, pecans, chard, arugula, mustard, olive oil, garlic, salt"
+dish_1563221054,298.877594,170.0,test,"chicken breast, cherry tomatoes, vinegar, white rice, pork, wheat berry, spinach (raw), onions, zucchini, parsley, rosemary, olive oil, parmesan cheese, thyme, mustard, arugula, cranberries, garlic, salt, apple"
+dish_1558375886,1050.511108,277.0,test,"almonds, sausage, grapes"
+dish_1560975628,348.272644,296.0,test,"broccoli, hominy, olive oil, bell peppers, garlic, parsley, caesar salad, jalapenos, cabbage, wheat berry, tomatoes, chili, lime, salt, cheese pizza, lemon juice, chicken thighs"
+dish_1559578579,142.579987,78.0,test,"bacon, strawberries"
+dish_1563221157,418.152008,352.0,test,"salt, broccoli, lime, onions, olive oil, rosemary, vinegar, parmesan cheese, spinach (raw), sour cream, corn, parsley, zucchini, thyme, black beans, white rice, cheese, apple, chicken breast, garlic, cranberries, arugula, tortilla chips, wheat berry, pork, cherry tomatoes, chili, mustard, tomatoes"
+dish_1559934477,25.08,57.0,test,caesar salad
+dish_1565810969,4.6,20.0,test,spinach (raw)
+dish_1564687013,330.840851,224.0,test,"fish, onions, steak, ketchup, vinegar, spinach (raw), white rice, kale, jalapenos, bell peppers, cilantro, lime, millet, olive oil, shallots, salt"
+dish_1562172561,150.799988,290.0,test,egg whites
+dish_1558114145,57.27,83.0,test,grapes
+dish_1566414291,345.14212,244.0,test,"olive oil, roasted potatoes, quinoa"
+dish_1561147997,185.180023,133.0,test,"chard, vinegar, arugula, blueberries, olive oil, cheese pizza, almonds, salt, raspberries, mustard, zucchini, carrot"
+dish_1565894858,132.839996,27.0,test,cookies
+dish_1565034605,52.491199,52.0,test,"lettuce, mixed greens, lime, olive oil, vinegar, cucumbers, onions, pepper, salt, cherry tomatoes"
+dish_1563897981,243.540009,138.0,test,"scrambled eggs, bacon"
+dish_1567107839,174.284485,156.0,test,"bell peppers, cilantro, lime, onions, kale, salt, olive oil, ketchup, jalapenos, fish, shallots, white rice"
+dish_1566849895,112.309998,153.0,test,"olives, carrot"
+dish_1559850283,271.707001,47.0,test,almonds
+dish_1562099076,110.181,61.0,test,"olive oil, pepper, cheese pizza, salt, carrot"
+dish_1563295044,241.975372,158.0,test,"yam, sweet potato, pineapple, olive oil, bacon"
+dish_1563909550,310.31958,273.0,test,"cucumbers, mustard, mustard greens, olive oil, garlic, green beans, tomatoes, salt, fried rice, vinegar, spinach (raw)"
+dish_1558114209,30.6,90.0,test,cantaloupe
+dish_1563208439,92.610001,96.0,test,"raspberries, chicken apple sausage"
+dish_1558635523,55.899998,43.0,test,white rice
+dish_1562690950,109.061714,202.0,test,"pineapple, broccoli, berries, olive oil"
+dish_1558461792,331.0,233.0,test,"grapes, spinach (raw), cherry tomatoes, almonds"
+dish_1562700568,246.864426,318.0,test,"fish, pepper, arugula, lemon juice, parsley, snow peas, mixed greens, chive, salt, corn, cauliflower, apple, millet, lentils, vinegar, olive oil, onions, artichokes, garlic"
+dish_1564686966,153.204697,65.0,test,"ketchup, millet, salt, bell peppers, olive oil, spinach (raw), steak, vinegar, onions"
+dish_1565035774,57.5,185.0,test,"onions, cauliflower, bell peppers"
